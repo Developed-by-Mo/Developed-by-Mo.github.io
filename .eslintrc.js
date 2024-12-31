@@ -5,6 +5,7 @@ module.exports = {
   root: true,
   rules: {
     '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
-    'react/no-unescaped-entities': 'off'
+    'react/no-unescaped-entities': 'off',
+    'react/no-unused-vars': 'true'
   },
 };
