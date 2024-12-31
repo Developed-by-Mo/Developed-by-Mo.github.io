@@ -6,6 +6,6 @@ module.exports = {
   rules: {
     '@typescript-eslint/no-unused-vars': 0,
     'react/no-unescaped-entities': 'off',
-    'react/no-unused-vars': 'false'
+    'react/no-unused-vars': 0
   },
 };
