@@ -4,7 +4,7 @@ module.exports = {
   plugins: ['@typescript-eslint'],
   root: true,
   rules: {
-    '@typescript-eslint/no-unused-vars': 'off',
+    '@typescript-eslint/no-unused-vars': 0,
     'react/no-unescaped-entities': 'off',
     'react/no-unused-vars': 'false'
   },
