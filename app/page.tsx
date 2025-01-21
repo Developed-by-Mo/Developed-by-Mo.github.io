@@ -166,7 +166,7 @@ export default function Home() {
               </CardContent>
               <CardFooter>
                 <Button asChild variant="outline">
-                  <Link href="https://github.com/yourusername/dota2tracker" target="_blank">
+                  <Link href="https://github.com/Developed-by-Mo/Dota-2-Tracker" target="_blank">
                     <Github className="mr-2 h-4 w-4" />
                     View on GitHub
                   </Link>
@@ -193,7 +193,7 @@ export default function Home() {
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground">
-                Worked as a Software Engineer Intern in the App Department developing and maintaining Android & iOS mobile applications using with Flutter, Dart and Swift.
+                Worked as a Software Engineer Intern in the App Department developing and maintaining Android & iOS mobile applications using Flutter, Dart and Swift.
               </p>
             </CardContent>
           </Card>
