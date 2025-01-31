@@ -58,7 +58,7 @@ export default function Home() {
       transition={{ duration: 0.5, delay: 0.4 }}
     >
       <Button asChild className="mt-8">
-        <Link href="https://drive.google.com/file/d/1ug0_Fil7_FNQ5elO3pAKt5qNypGFKGzZ/view" target="_blank">
+        <Link href="https://drive.google.com/file/d/13oPdjqXrkMhpuKEatXz3BS-pj2zfTeLm/view?usp=sharing" target="_blank">
           <FileText className="mr-2 h-4 w-4" />
           View Resume
         </Link>
@@ -154,7 +154,7 @@ export default function Home() {
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-red-500 to-yellow-400 flex items-center justify-center">
                     <Image src="/dota2tracker.png?height=48&width=48" width={48} height={48} alt="Dota 2 Tracker Icon" className="rounded-full" />
                   </div>
-                  <CardTitle>Dota 2 Tracker</CardTitle>
+                  <CardTitle>Dota 2 Tracker (Coming Soon)</CardTitle>
                 </div>
                 <CardDescription>Mobile Statistics App</CardDescription>
               </CardHeader>
