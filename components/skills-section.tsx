@@ -28,7 +28,6 @@ const technologies = [
   { name: "HTML", icon: <FontAwesomeIcon icon={faHtml5} className="w-4 h-4 mr-2" /> },
   { name: "CSS", icon: <FontAwesomeIcon icon={faCss3Alt} className="w-4 h-4 mr-2" /> },
   { name: "JavaScript", icon: <FontAwesomeIcon icon={faJs} className="w-4 h-4 mr-2" /> },
-  { name: "C#", icon: <FontAwesomeIcon icon={faCuttlefish} className="w-4 h-4 mr-2" /> }
 ]
 
 const softSkills = [

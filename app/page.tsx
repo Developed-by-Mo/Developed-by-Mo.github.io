@@ -58,7 +58,7 @@ export default function Home() {
       transition={{ duration: 0.5, delay: 0.4 }}
     >
       <Button asChild className="mt-8">
-        <Link href="https://drive.google.com/file/d/13oPdjqXrkMhpuKEatXz3BS-pj2zfTeLm/view?usp=sharing" target="_blank">
+        <Link href="https://drive.google.com/file/d/1_ZLOAf-fZiH5mM5du2sqS4r7_VhoXnoe/view?usp=sharing" target="_blank">
           <FileText className="mr-2 h-4 w-4" />
           View Resume
         </Link>
@@ -77,7 +77,7 @@ export default function Home() {
           className="grid gap-12 md:grid-cols-2 md:items-center"
         >
           <div className="relative aspect-square overflow-hidden rounded-full border-4 border-primary/10">
-            <Image src="/insta1.jpg" alt="Mostafa" fill className="object-cover" />
+            <Image src="/instawexpanded.jpg" alt="Mostafa" fill className="object-cover" />
           </div>
           <div>
             <h2 className="text-3xl font-bold">About Me</h2>
@@ -110,6 +110,51 @@ export default function Home() {
       <section id="projects" className="py-20">
         <h2 className="mb-12 text-3xl font-bold">Projects</h2>
         <div className="grid gap-6 md:grid-cols-2">
+        <motion.div
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.5, delay: 0.2 }}
+  viewport={{ once: true }}
+>
+  <Card>
+    <CardHeader>
+      <div className="flex items-center space-x-4">
+        <div className="w-12 h-12 rounded-full bg-gradient-to-br from-red-500 to-yellow-400 flex items-center justify-center">
+          <Image src="/dota2tracker.png?height=48&width=48" width={48} height={48} alt="Dota 2 Tracker Icon" className="rounded-full" />
+        </div>
+        <CardTitle>Dota 2 Tracker</CardTitle>
+      </div>
+      <CardDescription>Mobile Statistics App</CardDescription>
+    </CardHeader>
+    <CardContent>
+      <p className="text-muted-foreground">
+        A Flutter mobile app that allows users to track accurate up-to-date statistics for Dota 2 using STRATZ and
+        OpenDota APIs.
+      </p>
+    </CardContent>
+    <CardFooter className="flex items-center gap-4">
+      <Button asChild variant="outline">
+        <Link href="https://github.com/Developed-by-Mo/Dota-2-Tracker" target="_blank">
+          <Github className="mr-2 h-4 w-4" />
+          View on GitHub
+        </Link>
+      </Button>
+      <Link 
+        href="https://play.google.com/store/apps/details?id=com.developedbymo.dota2tracker" 
+        target="_blank"
+        className="transition-transform duration-300 ease-in-out hover:scale-105"
+      >
+        <Image 
+          src="/Google_Play_Store_badge_EN.svg" 
+          alt="Get it on Google Play" 
+          width={135} 
+          height={40} 
+          className="h-10 w-auto"
+        />
+      </Link>
+    </CardFooter>
+  </Card>
+</motion.div>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -122,7 +167,7 @@ export default function Home() {
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-blue-500 to-teal-400 flex items-center justify-center">
                     <Image src="/Generalms.png?height=48&width=48" width={48} height={48} alt="GenerAlms Icon" className="rounded-full" />
                   </div>
-                  <CardTitle>GenerAlms</CardTitle>
+                  <CardTitle>GenerAlms (Deprecated)</CardTitle>
                 </div>
                 <CardDescription>Mobile App Donation Platform</CardDescription>
               </CardHeader>
@@ -135,38 +180,6 @@ export default function Home() {
               <CardFooter>
                 <Button asChild variant="outline">
                   <Link href="https://github.com/Developed-by-Mo/GenerAlms" target="_blank">
-                    <Github className="mr-2 h-4 w-4" />
-                    View on GitHub
-                  </Link>
-                </Button>
-              </CardFooter>
-            </Card>
-          </motion.div>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            viewport={{ once: true }}
-          >
-            <Card>
-              <CardHeader>
-                <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-red-500 to-yellow-400 flex items-center justify-center">
-                    <Image src="/dota2tracker.png?height=48&width=48" width={48} height={48} alt="Dota 2 Tracker Icon" className="rounded-full" />
-                  </div>
-                  <CardTitle>Dota 2 Tracker (Coming Soon)</CardTitle>
-                </div>
-                <CardDescription>Mobile Statistics App</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">
-                  A Flutter mobile app that allows users to track accurate up-to-date statistics for Dota 2 using STRATZ and
-                  OpenDota APIs.
-                </p>
-              </CardContent>
-              <CardFooter>
-                <Button asChild variant="outline">
-                  <Link href="https://github.com/Developed-by-Mo/Dota-2-Tracker" target="_blank">
                     <Github className="mr-2 h-4 w-4" />
                     View on GitHub
                   </Link>
@@ -223,7 +236,7 @@ export default function Home() {
           <h2 className="text-3xl font-bold">Get in Touch</h2>
           <p className="mt-4 text-lg text-muted-foreground">Feel free to reach out for collaborations or just a friendly hello</p>
           <p className="mt-2 text-xl font-semibold text-blue-500 dark:text-blue-400">
-              mostafabusiness61104@gmail.com
+              mostafasalama.my@gmail.com
             </p>
           <Button asChild className="mt-6">
             <Link href="mailto:mostafabusiness61104@gmail.com">

@@ -2,13 +2,13 @@
   "name": "my-portfolio",
   "version": "0.1.0",
   "private": true,
-    "scripts": {
-      "dev": "next dev",
-      "build": "next build",
-      "start": "next start",
-      "lint": "next lint",
-      "deploy": "gh-pages -d out"
-    },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "deploy": "gh-pages -d out"
+  },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^6.7.2",
     "@fortawesome/free-brands-svg-icons": "^6.7.2",
@@ -19,10 +19,11 @@
     "clsx": "^2.1.1",
     "framer-motion": "^11.14.3",
     "lucide-react": "^0.468.0",
-    "next": "14.2.16",
+    "next": "^14.2.16",
     "next-themes": "^0.4.4",
     "react": "^18",
     "react-dom": "^18",
+    "react-mobile-app-button": "^1.2.18",
     "react-particles": "^2.9.3",
     "react-simple-typewriter": "^5.0.1",
     "tailwind-merge": "^2.5.5",
