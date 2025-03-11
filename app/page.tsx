@@ -67,7 +67,7 @@ export default function Home() {
   </motion.div>
 </section>
 
-      {/* About Section */}
+      {/*  About Section  */}
       <section id="about" className="py-20">
         <motion.div
           initial={{ opacity: 0 }}
