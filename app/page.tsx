@@ -58,7 +58,7 @@ export default function Home() {
       transition={{ duration: 0.5, delay: 0.4 }}
     >
       <Button asChild className="mt-8">
-        <Link href="https://drive.google.com/file/d/1_ZLOAf-fZiH5mM5du2sqS4r7_VhoXnoe/view?usp=sharing" target="_blank">
+        <Link href="https://drive.google.com/file/d/1L0Cnu56oIlpFMJRB9JTJWNdoRAVQPL_a/view?usp=sharing" target="_blank">
           <FileText className="mr-2 h-4 w-4" />
           View Resume
         </Link>
