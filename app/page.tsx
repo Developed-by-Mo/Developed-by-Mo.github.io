@@ -120,9 +120,9 @@ export default function Home() {
     <CardHeader>
       <div className="flex items-center space-x-4">
         <div className="w-12 h-12 rounded-full bg-gradient-to-br from-red-500 to-yellow-400 flex items-center justify-center">
-          <Image src="/dota2tracker.png?height=48&width=48" width={48} height={48} alt="Dota 2 Tracker Icon" className="rounded-full" />
+          <Image src="/compass-logo.png?height=48&width=48" width={48} height={48} alt="Compass for Dota 2 Icon" className="rounded-full" />
         </div>
-        <CardTitle>Dota 2 Tracker</CardTitle>
+        <CardTitle>Compass for Dota 2</CardTitle>
       </div>
       <CardDescription>Mobile Statistics App</CardDescription>
     </CardHeader>
@@ -134,7 +134,7 @@ export default function Home() {
     </CardContent>
     <CardFooter className="flex items-center gap-4">
       <Button asChild variant="outline">
-        <Link href="https://github.com/Developed-by-Mo/Dota-2-Tracker" target="_blank">
+        <Link href="https://github.com/Developed-by-Mo/Compass" target="_blank">
           <Github className="mr-2 h-4 w-4" />
           View on GitHub
         </Link>
@@ -169,7 +169,7 @@ export default function Home() {
                   </div>
                   <CardTitle>GenerAlms (Deprecated)</CardTitle>
                 </div>
-                <CardDescription>Mobile App Donation Platform</CardDescription>
+                <CardDescription>Mobile Donation Platform App</CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
