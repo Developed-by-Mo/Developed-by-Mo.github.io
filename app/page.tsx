@@ -3,21 +3,21 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Github, Linkedin, Mail, FileText, ExternalLink } from 'lucide-react'
+import { Github, Linkedin, Mail, FileText } from "lucide-react"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card"
 import Link from "next/link"
 import { SkillsSection } from "@/components/skills-section"
-import { useTypewriter, Cursor } from 'react-simple-typewriter'
+import { useTypewriter, Cursor } from "react-simple-typewriter"
 import { useTheme } from "next-themes"
-import { ParticlesBackground } from "@/components/ParticlesBackground";
+import { ParticlesBackground } from "@/components/ParticlesBackground"
 
 export default function Home() {
   const { theme } = useTheme()
 
   const [text] = useTypewriter({
-    words: ['<Software Engineer/>', '<Mobile App Developer/>', '<Web Developer/>'],
+    words: ["<Software Engineer/>", "<Mobile App Developer/>", "<Web Developer/>"],
     loop: 0,
     typeSpeed: 70,
     deleteSpeed: 50,
@@ -33,9 +33,13 @@ export default function Home() {
     >
       {/* Hero Section */}
       <section className="h-screen flex flex-col justify-center items-center relative">
-        <ParticlesBackground className="absolute inset-0" isDarkMode={theme === 'dark'} fullScreen={{
-          enable: false
-        }} />
+        <ParticlesBackground
+          className="absolute inset-0"
+          isDarkMode={theme === "dark"}
+          fullScreen={{
+            enable: false,
+          }}
+        />
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -43,13 +47,14 @@ export default function Home() {
           className="flex flex-col items-center text-center relative z-10"
         >
           <h1 className="text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight mb-4">
-            Hi, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-teal-400">Mostafa</span>
+            Hi, I'm{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-teal-400">Mostafa</span>
           </h1>
           {/* Updated typewriter with themed styling */}
           <div className="h-8 flex items-center justify-center">
             <p className="text-xl font-medium text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-teal-400 dark:from-blue-400 dark:to-teal-300">
               {text}
-              <Cursor cursorStyle='_' />
+              <Cursor cursorStyle="_" />
             </p>
           </div>
           <motion.div
@@ -58,7 +63,10 @@ export default function Home() {
             transition={{ duration: 0.5, delay: 0.4 }}
           >
             <Button asChild className="mt-8">
-              <Link href="https://drive.google.com/file/d/1L0Cnu56oIlpFMJRB9JTJWNdoRAVQPL_a/view?usp=sharing" target="_blank">
+              <Link
+                href="https://drive.google.com/file/d/1L0Cnu56oIlpFMJRB9JTJWNdoRAVQPL_a/view?usp=sharing"
+                target="_blank"
+              >
                 <FileText className="mr-2 h-4 w-4" />
                 View Resume
               </Link>
@@ -120,16 +128,31 @@ export default function Home() {
               <CardHeader>
                 <div className="flex items-center space-x-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-red-500 to-yellow-400 flex items-center justify-center">
-                    <Image src="/compass-logo.png?height=48&width=48" width={48} height={48} alt="Compass for Dota 2 Icon" className="rounded-full" />
+                    <Image
+                      src="/compass-logo.png?height=48&width=48"
+                      width={48}
+                      height={48}
+                      alt="Compass for Dota 2 Icon"
+                      className="rounded-full"
+                    />
                   </div>
                   <CardTitle>Compass for Dota 2</CardTitle>
                 </div>
                 <CardDescription>Mobile Statistics App</CardDescription>
               </CardHeader>
-              <CardContent>
+              <CardContent className="space-y-4">
+                <div className="mt-0 aspect-video w-full max-w-[300px] mx-auto overflow-hidden rounded-md">
+                  <iframe
+                    className="w-full h-full"
+                    src="https://www.youtube.com/embed/4ChXWF5jBP0"
+                    title="Compass for Dota 2 Showcase"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  ></iframe>
+                </div>
                 <p className="text-muted-foreground">
-                  A Flutter mobile app that allows users to track accurate up-to-date statistics for Dota 2 using STRATZ and
-                  OpenDota APIs.
+                  A Flutter mobile app that allows users to track accurate up-to-date statistics for Dota 2 using STRATZ
+                  and OpenDota APIs.
                 </p>
               </CardContent>
               <CardFooter className="flex items-center gap-4">
@@ -152,7 +175,13 @@ export default function Home() {
               <CardHeader>
                 <div className="flex items-center space-x-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-blue-500 to-teal-400 flex items-center justify-center">
-                    <Image src="/Generalms.png?height=48&width=48" width={48} height={48} alt="GenerAlms Icon" className="rounded-full" />
+                    <Image
+                      src="/Generalms.png?height=48&width=48"
+                      width={48}
+                      height={48}
+                      alt="GenerAlms Icon"
+                      className="rounded-full"
+                    />
                   </div>
                   <CardTitle>GenerAlms (Deprecated)</CardTitle>
                 </div>
@@ -193,7 +222,8 @@ export default function Home() {
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground">
-                Worked as a Software Engineer Intern in the App Department developing and maintaining Android & iOS mobile applications using Flutter, Dart and Swift.
+                Worked as a Software Engineer Intern in the App Department developing and maintaining Android & iOS
+                mobile applications using Flutter, Dart and Swift.
               </p>
             </CardContent>
           </Card>
@@ -204,7 +234,8 @@ export default function Home() {
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground">
-                Freelance work creating 3D art and graphic designs for various clients worldwide using Blender, Adobe Photoshop, and Cinema4D.
+                Freelance work creating 3D art and graphic designs for various clients worldwide using Blender, Adobe
+                Photoshop, and Cinema4D.
               </p>
             </CardContent>
           </Card>
@@ -221,10 +252,10 @@ export default function Home() {
           className="text-center"
         >
           <h2 className="text-3xl font-bold">Get in Touch</h2>
-          <p className="mt-4 text-lg text-muted-foreground">Feel free to reach out for collaborations or just a friendly hello</p>
-          <p className="mt-2 text-xl font-semibold text-blue-500 dark:text-blue-400">
-            mostafasalama.my@gmail.com
+          <p className="mt-4 text-lg text-muted-foreground">
+            Feel free to reach out for collaborations or just a friendly hello
           </p>
+          <p className="mt-2 text-xl font-semibold text-blue-500 dark:text-blue-400">mostafasalama.my@gmail.com</p>
           <Button asChild className="mt-6">
             <Link href="mailto:mostafabusiness61104@gmail.com">
               <Mail className="mr-2 h-4 w-4" />
