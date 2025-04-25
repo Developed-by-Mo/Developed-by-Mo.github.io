@@ -90,8 +90,8 @@ export default function Home() {
           <div>
             <h2 className="text-3xl font-bold">About Me</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              I'm a 20-year-old software engineer based in Selangor, Malaysia. Currently pursuing my final year in a
-              bachelor's degree at Asia Pacific University, I specialize in mobile app development using Flutter.
+              I'm a 20-year-old software engineer based in Selangor, Malaysia. Currently pursuing a
+              bachelor's degree in Software Engineering at Asia Pacific University. I specialize in mobile app development.
             </p>
             <div className="mt-6 flex gap-4">
               <Button asChild>
