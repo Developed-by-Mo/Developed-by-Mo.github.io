@@ -23,7 +23,7 @@
     "next-themes": "^0.4.4",
     "react": "^18",
     "react-dom": "^18",
-    "react-mobile-app-button": "^1.2.18",
+    "react-mobile-app-button": "^1.0.13",
     "react-particles": "^2.9.3",
     "react-simple-typewriter": "^5.0.1",
     "tailwind-merge": "^2.5.5",
