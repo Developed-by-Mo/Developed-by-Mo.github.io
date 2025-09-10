@@ -36,7 +36,7 @@ export function ParticlesBackground({ className, isDarkMode }: ParticlesBackgrou
           interactivity: {
             events: {
               onClick: {
-                enable: true,
+                enable: false,
                 mode: "push",
               },
               onHover: {
