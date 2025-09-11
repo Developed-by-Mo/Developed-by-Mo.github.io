@@ -318,7 +318,7 @@ export default function Home() {
                         >
                           <iframe
                             className="w-full h-full"
-                            src="https://www.youtube.com/embed/4ChXWF5jBP0"
+                            src="https://www.youtube.com/embed/YQsEUk28seg?si=E4sf2muq_Vi7xtDE"
                             title="QuickHire Showcase"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
